@@ -1,0 +1,4 @@
+NAME                         READY   STATUS      RESTARTS   AGE     IP           NODE                 NOMINATED NODE   READINESS GATES
+inference-784c64b5d4-5vgxw   1/1     Running     0          14m     10.42.0.11   k3d-fraud-server-0   <none>           <none>
+inference-784c64b5d4-nxj98   1/1     Running     0          8m25s   10.42.0.13   k3d-fraud-server-0   <none>           <none>
+model-download-t2fbj         0/1     Completed   0          14m     10.42.0.12   k3d-fraud-server-0   <none>           <none>

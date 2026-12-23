@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: model-download
+spec:
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: download
+          image: ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0
+          command:
+            - sh
+            - -c
+            - "mkdir -p /data/models && cp -v /app/models/* /data/models/"
+          volumeMounts:
+            - name: data
+              mountPath: /data
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: inference-data

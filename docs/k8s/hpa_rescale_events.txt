@@ -1,0 +1,3 @@
+LAST SEEN   TYPE     REASON              OBJECT                              MESSAGE
+8m19s       Normal   SuccessfulRescale   horizontalpodautoscaler/inference   New size: 3; reason: cpu resource utilization (percentage of request) above target
+2s          Normal   SuccessfulRescale   horizontalpodautoscaler/inference   New size: 2; reason: All metrics below target

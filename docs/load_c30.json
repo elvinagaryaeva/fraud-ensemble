@@ -1,0 +1,45 @@
+{
+  "load_test": {
+    "url": "http://localhost:8080/v2/models/fraud-ensemble/infer",
+    "concurrency": 30,
+    "duration_s": 30.07,
+    "requests": 8675,
+    "rps": 288.53,
+    "latency_ms": {
+      "mean": 103.89,
+      "p50": 102.58,
+      "p95": 142.11,
+      "p99": 164.13
+    },
+    "status_codes": {
+      "200": 8675
+    }
+  },
+  "container": {
+    "name": "fraud-inference",
+    "restarts_before": 0,
+    "restarts_after": 0,
+    "samples_total": 15,
+    "samples_active": 15,
+    "samples_idle_boundary": 0,
+    "errors": 0,
+    "cpu_percent": {
+      "min": 305.39,
+      "max": 336.53,
+      "avg": 323.91,
+      "p95": 336.53
+    },
+    "mem_used_mib": {
+      "min": 89.04,
+      "max": 89.82,
+      "avg": 89.52
+    },
+    "mem_percent": {
+      "max": 2.4
+    },
+    "pids": {
+      "min": 43,
+      "max": 43
+    }
+  }
+}

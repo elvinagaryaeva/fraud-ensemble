@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv-convert/
+.venv/
+
+# Артефакты сборки / локальные
+metadata.json
+*.log
+.DS_Store
+
+# Модели в .pkl и архивы — не коммитим всё, кроме нужного тестам
+*.pkl
+*.tflite
+submission*
+fraud_models_bundle.zip
+
+# Исключения: эти .pkl нужны для тестов
+!scalers.pkl
+!rf_model.pkl

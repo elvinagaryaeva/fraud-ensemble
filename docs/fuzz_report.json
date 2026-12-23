@@ -1,0 +1,443 @@
+{
+  "model_name": "fraud-ensemble",
+  "signature": {
+    "name": "input",
+    "datatype": "FP32",
+    "shape": [
+      1,
+      21
+    ]
+  },
+  "summary": {
+    "total": 70,
+    "valid": 27,
+    "invalid": 37,
+    "mutation": 6,
+    "passed": 70,
+    "failed": 0,
+    "got_500": 0
+  },
+  "failures": [],
+  "results": [
+    {
+      "kind": "valid",
+      "name": "valid:zeros",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:ones",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:small_pos",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:large_pos",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:very_large",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:neg",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:neg_large",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:neg_very_large",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:mixed_small",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:very_small",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:neg_zero",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:sparse",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_u_0",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_u_1",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_u_2",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_u_3",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_u_4",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_n_0",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_n_1",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_n_2",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_n_3",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_n_4",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_pos_0",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_pos_1",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_pos_2",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_pos_3",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "valid",
+      "name": "valid:rand_pos_4",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "len:too_short",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "len:too_long",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "len:empty",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "float:nan",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "float:inf",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "float:neg_inf",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "data:str",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "data:null",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "data:bool",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "data:dict",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "dtype:INT32",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "dtype:FP16",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "dtype:STRING",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "name:wrong",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:wrong_last_minus",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:wrong_last_plus",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:empty",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:3d",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:1d",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:zero_dim",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:negative",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:float",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "shape:dict",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "missing:data",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "missing:shape",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "missing:name",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "missing:datatype",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "missing:inputs",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "inputs:empty",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "inputs:two",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "extra:root",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "extra:input",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "mismatch:shape_21_data_20",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid",
+      "name": "mismatch:shape_21_data_22",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid_raw",
+      "name": "json:broken",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid_raw",
+      "name": "json:empty",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "invalid_raw",
+      "name": "json:not_object",
+      "status": 422,
+      "ok": true
+    },
+    {
+      "kind": "mutation",
+      "name": "batch:2",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "mutation",
+      "name": "batch:4",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "mutation",
+      "name": "batch:100",
+      "status": 400,
+      "ok": true
+    },
+    {
+      "kind": "mutation",
+      "name": "dtype:FP64",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "mutation",
+      "name": "shape:str_numeric",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "kind": "mutation",
+      "name": "float:extreme_max32",
+      "status": 200,
+      "ok": true
+    }
+  ]
+}

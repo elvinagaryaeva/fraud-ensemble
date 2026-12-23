@@ -1,0 +1,44 @@
+/scalers.pkl
+/scalers_dump.json
+/fraud_models_bundle.zip
+/convert_isolation.py
+/dump_scalers.py
+/smoke_preprocess.py
+/tests/
+/.venv-convert/
+/.venv-sklearn122/
+/__pycache__/
+*.pyc
+/.git/
+/check.yaml
+/examples/
+/docs/
+/.
+
+# venv и кэши
+.venv-convert/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# НЕ нужны в образе
+tests/
+docs/
+examples/
+k8s/
+.github/
+check.yaml
+README.md
+requirements-convert.txt
+
+# .pkl, архивы, tflite — в образ не идут
+*.pkl
+*.tflite
+submission*
+fraud_models_bundle.zip
+
+# Артефакты
+metadata.json
+*.log
+.DS_Store

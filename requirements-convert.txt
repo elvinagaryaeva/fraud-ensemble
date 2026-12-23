@@ -1,0 +1,9 @@
+scikit-learn==1.2.2
+numpy==1.26.4
+onnx==1.15.0
+skl2onnx==1.20.0
+onnxruntime==1.19.2
+pickle-mixin==1.0.2
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2

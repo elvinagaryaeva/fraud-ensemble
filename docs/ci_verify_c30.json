@@ -1,0 +1,45 @@
+{
+  "load_test": {
+    "url": "http://localhost:8080/v2/models/fraud-ensemble/infer",
+    "concurrency": 30,
+    "duration_s": 30.05,
+    "requests": 8752,
+    "rps": 291.23,
+    "latency_ms": {
+      "mean": 102.95,
+      "p50": 100.99,
+      "p95": 141.36,
+      "p99": 161.67
+    },
+    "status_codes": {
+      "200": 8752
+    }
+  },
+  "container": {
+    "name": "ci-check",
+    "restarts_before": 0,
+    "restarts_after": 0,
+    "samples_total": 16,
+    "samples_active": 15,
+    "samples_idle_boundary": 1,
+    "errors": 0,
+    "cpu_percent": {
+      "min": 313.85,
+      "max": 332.76,
+      "avg": 323.04,
+      "p95": 332.76
+    },
+    "mem_used_mib": {
+      "min": 97.99,
+      "max": 99.34,
+      "avg": 99.01
+    },
+    "mem_percent": {
+      "max": 2.66
+    },
+    "pids": {
+      "min": 36,
+      "max": 43
+    }
+  }
+}

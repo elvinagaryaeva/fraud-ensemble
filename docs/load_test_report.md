@@ -25,3 +25,11 @@
 **Вывод:** стабильно до ~289 RPS на 4 CPU; при дальнейшем росте нагрузки растёт только latency.
 
 **Воспроизведение:** `python tests/load_test.py --monitor-container fraud-inference --report docs/load_c30.json -c 30 -z 30 --interval 0.5`
+
+**UPD: Верификация CI-образа:** `ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0`
+(git tag `v1.0.0`, digest `sha-18ff40d5b72c80cf4b8aa9e18ea0b0bad9fcb6a1`) - smoke-test
+`/v2/health/ready` и `/infer` прошли, контрольный прогон `c=30`:
+296.67 RPS, p50 99.46 ms, p95 139.70 ms, p99 159.06 ms, 0 errors,
+CPU 314.47–336.02%, RAM ~92 MiB, restarts 0→0 — совпадает
+с локальным образом в пределах шума (±3%).
+Сырые данные: `docs/ci_verify_c30.json`.

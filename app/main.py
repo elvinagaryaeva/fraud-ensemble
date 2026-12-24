@@ -22,6 +22,31 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
 
+
+import pg8000.native
+
+def load_features_from_db(tx_id: str):
+    conn = pg8000.native.Connection(
+        user=os.getenv("user"),
+        password=os.getenv("password"),
+        host=os.getenv("host"),
+        port=int(os.getenv("port", "5432")),
+        database=os.getenv("dbname"),
+)
+    )
+    try:
+        rows = conn.run(
+            "SELECT * FROM transactions WHERE id = :id", id=tx_id
+        )
+        if not rows:
+            return None
+        row = rows[0]
+        # порядок колонок = порядок feature_names.json (21 признак)
+        return [float(x) for x in row[1:22]]
+    finally:
+        conn.close()
+
+
 MODEL_NAME = os.getenv("MODEL_NAME", "fraud-ensemble")
 MODEL_VERSION = os.getenv("MODEL_VERSION", "1.0.0")
 MODEL_PATH = os.getenv("MODEL_PATH", "models")
@@ -151,6 +176,15 @@ def infer(model_name: str, req: InferenceRequest):
     probs = np.asarray(result["probabilities"], dtype=np.float32)
     if probs.ndim == 1:
         probs = probs.reshape(-1, 1)
+
+
+    if req.id:
+        feats = load_features_from_db(req.id)
+        if feats is not None:
+            x = np.asarray(feats, dtype=np.float32).reshape(1, -1)
+        else:
+            raise HTTPException(404, f"transaction '{req.id}' not found")
+
 
     out_tensors = [
         OutputTensor(

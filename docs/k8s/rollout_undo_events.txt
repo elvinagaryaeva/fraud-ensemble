@@ -1,0 +1,30 @@
+5m          Warning   Unhealthy                      pod/inference-668d6497b7-kjxvm      Readiness probe failed: Get "http://10.42.0.27:8080/v2/health/ready": dial tcp 10.42.0.27:8080: connect: connection refused
+4m54s       Warning   Unhealthy                      pod/inference-668d6497b7-kjxvm      Liveness probe failed: Get "http://10.42.0.27:8080/v2/health/live": dial tcp 10.42.0.27:8080: connect: connection refused
+4m50s       Normal    SuccessfulDelete               replicaset/inference-588659668      Deleted pod: inference-588659668-87752
+4m50s       Normal    ScalingReplicaSet              deployment/inference                Scaled down replica set inference-588659668 from 1 to 0
+4m50s       Normal    Killing                        pod/inference-588659668-87752       Stopping container inference
+4m3s        Normal    ScalingReplicaSet              deployment/inference                Scaled up replica set inference-588659668 from 0 to 1
+4m3s        Normal    SuccessfulCreate               replicaset/inference-588659668      Created pod: inference-588659668-gmwfv
+4m2s        Normal    Started                        pod/inference-588659668-gmwfv       Container started
+4m2s        Normal    Pulled                         pod/inference-588659668-gmwfv       Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m2s        Normal    Created                        pod/inference-588659668-gmwfv       Container created
+4m1s        Normal    Pulled                         pod/inference-588659668-gmwfv       Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m1s        Normal    Created                        pod/inference-588659668-gmwfv       Container created
+4m          Normal    Started                        pod/inference-588659668-gmwfv       Container started
+3m49s       Warning   Unhealthy                      pod/inference-588659668-gmwfv       Readiness probe failed: Get "http://10.42.0.28:8080/v2/health/ready": dial tcp 10.42.0.28:8080: connect: connection refused
+3m39s       Normal    ScalingReplicaSet              deployment/inference                Scaled up replica set inference-588659668 from 1 to 2
+3m39s       Normal    SuccessfulDelete               replicaset/inference-668d6497b7     Deleted pod: inference-668d6497b7-64bnr
+3m39s       Normal    ScalingReplicaSet              deployment/inference                Scaled down replica set inference-668d6497b7 from 2 to 1
+3m38s       Normal    Pulled                         pod/inference-588659668-9ldq7       Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+3m38s       Normal    Created                        pod/inference-588659668-9ldq7       Container created
+3m38s       Normal    SuccessfulCreate               replicaset/inference-588659668      Created pod: inference-588659668-9ldq7
+3m38s       Normal    Killing                        pod/inference-668d6497b7-64bnr      Stopping container inference
+3m37s       Normal    Started                        pod/inference-588659668-9ldq7       Container started
+3m36s       Normal    Pulled                         pod/inference-588659668-9ldq7       Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+3m36s       Normal    Created                        pod/inference-588659668-9ldq7       Container created
+3m36s       Normal    Started                        pod/inference-588659668-9ldq7       Container started
+3m24s       Normal    Killing                        pod/inference-668d6497b7-kjxvm      Stopping container inference
+3m24s       Normal    SuccessfulDelete               replicaset/inference-668d6497b7     Deleted pod: inference-668d6497b7-kjxvm
+3m24s       Normal    ScalingReplicaSet              deployment/inference                Scaled down replica set inference-668d6497b7 from 1 to 0
+3m12s       Warning   FailedGetResourceMetric        horizontalpodautoscaler/inference   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+3m12s       Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/inference   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)

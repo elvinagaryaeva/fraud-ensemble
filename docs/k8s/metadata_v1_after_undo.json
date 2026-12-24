@@ -1,0 +1,34 @@
+{
+    "name": "fraud-ensemble",
+    "versions": [
+        "1.0.0"
+    ],
+    "platform": "onnx",
+    "inputs": [
+        {
+            "name": "input",
+            "datatype": "FP32",
+            "shape": [
+                1,
+                21
+            ]
+        }
+    ],
+    "outputs": [
+        {
+            "name": "label",
+            "datatype": "INT64",
+            "shape": [
+                -1
+            ]
+        },
+        {
+            "name": "probabilities",
+            "datatype": "FP32",
+            "shape": [
+                -1,
+                2
+            ]
+        }
+    ]
+}

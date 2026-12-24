@@ -1,0 +1,93 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: db-seed
+spec:
+  template:
+    spec:
+      restartPolicy: Never
+      initContainers:
+        - name: wait-for-postgres
+          image: postgres:15-alpine
+          command:
+            - sh
+            - -c
+            - "until pg_isready -h $PGHOST -U $PGUSER; do echo waiting for postgres; sleep 2; done"
+          env:
+            - name: PGHOST
+              valueFrom: { secretKeyRef: { name: inference-db, key: host } }
+            - name: PGUSER
+              valueFrom: { secretKeyRef: { name: inference-db, key: user } }
+            - name: PGPASSWORD
+              valueFrom: { secretKeyRef: { name: inference-db, key: password } }
+      containers:
+        - name: seed
+          image: postgres:15-alpine
+          env:
+            - name: PGHOST
+              valueFrom: { secretKeyRef: { name: inference-db, key: host } }
+            - name: PGPORT
+              valueFrom: { secretKeyRef: { name: inference-db, key: port } }
+            - name: PGUSER
+              valueFrom: { secretKeyRef: { name: inference-db, key: user } }
+            - name: PGPASSWORD
+              valueFrom: { secretKeyRef: { name: inference-db, key: password } }
+            - name: PGDATABASE
+              valueFrom: { secretKeyRef: { name: inference-db, key: dbname } }
+          command:
+            - sh
+            - -c
+            - |
+              psql -v ON_ERROR_STOP=1 <<'SQL'
+              CREATE TABLE IF NOT EXISTS transactions (
+                id TEXT PRIMARY KEY,
+                distance_from_home FLOAT,
+                distance_from_last_transaction FLOAT,
+                ratio_to_median_purchase_price FLOAT,
+                repeat_retailer FLOAT,
+                used_chip FLOAT,
+                used_pin_number FLOAT,
+                online_order FLOAT,
+                ratio_zscore FLOAT,
+                ratio_log FLOAT,
+                ratio_squared FLOAT,
+                ratio_sqrt FLOAT,
+                distance_ratio FLOAT,
+                distance_sum FLOAT,
+                chip_and_pin FLOAT,
+                online_and_repeat FLOAT,
+                high_ratio_flag FLOAT,
+                high_distance_flag FLOAT,
+                rolling_ratio_mean_10 FLOAT,
+                rolling_ratio_std_10 FLOAT,
+                rolling_ratio_mean_50 FLOAT,
+                rolling_ratio_std_50 FLOAT
+              );
+
+              INSERT INTO transactions (
+                id, distance_from_home, distance_from_last_transaction,
+                ratio_to_median_purchase_price, repeat_retailer, used_chip,
+                used_pin_number, online_order, ratio_zscore, ratio_log,
+                ratio_squared, ratio_sqrt, distance_ratio, distance_sum,
+                chip_and_pin, online_and_repeat, high_ratio_flag,
+                high_distance_flag, rolling_ratio_mean_10, rolling_ratio_std_10,
+                rolling_ratio_mean_50, rolling_ratio_std_50
+              ) VALUES (
+                'tx-001', 5, 2, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0.4, 7,
+                1, 0, 0, 0, 1, 0.1, 1, 0.1
+              ) ON CONFLICT (id) DO NOTHING;
+
+              INSERT INTO transactions (
+                id, distance_from_home, distance_from_last_transaction,
+                ratio_to_median_purchase_price, repeat_retailer, used_chip,
+                used_pin_number, online_order, ratio_zscore, ratio_log,
+                ratio_squared, ratio_sqrt, distance_ratio, distance_sum,
+                chip_and_pin, online_and_repeat, high_ratio_flag,
+                high_distance_flag, rolling_ratio_mean_10, rolling_ratio_std_10,
+                rolling_ratio_mean_50, rolling_ratio_std_50
+              ) VALUES (
+                'tx-002', 200, 150, 10, 0, 0, 0, 1, 5, 2.3, 100, 3.16,
+                0.75, 350, 0, 0, 1, 1, 8, 2, 5, 2
+              ) ON CONFLICT (id) DO NOTHING;
+
+              SQL

@@ -1,8 +1,23 @@
 transport: http
 port: 8080
-request_path: examples/infer_request.json
-image: ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0
 model_name: fraud-ensemble
+request_file: examples/infer_request.json
+inference_path: /v2/models/{model_name}/infer
+metadata_path: /v2/models/{model_name}
+
+image: ghcr.io/elvinagaryaeva/fraud-ensemble:3.0.0
+
 hpa: true
-db_features: false
-model_versioning: false
+model_versioning: true
+db_features: true
+
+db:
+  enabled: true
+  type: postgres
+  host: postgres
+  port: 5432
+  secret: inference-db
+  request_file: examples/infer_request_db.json
+  key: tx-001
+  initial_features: [5, 2, 1, 1, 1, 1, 0, 0, 0, 1, 1, 0.4, 7, 1, 0, 0, 0, 1, 0.1, 1, 0.1]
+  updated_features: [200, 150, 10, 0, 0, 0, 1, 5, 2.3, 100, 3.16, 0.75, 350, 0, 0, 1, 1, 8, 2, 5, 2]

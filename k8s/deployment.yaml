@@ -14,7 +14,7 @@ spec:
     spec:
       initContainers:
         - name: wait-for-models
-          image: ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0
+          image: ghcr.io/elvinagaryaeva/fraud-ensemble:3.0.0
           command:
             - sh
             - -c
@@ -25,12 +25,14 @@ spec:
               readOnly: true
       containers:
         - name: inference
-          image: ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0
+          image: ghcr.io/elvinagaryaeva/fraud-ensemble:3.0.0
           ports:
             - containerPort: 8080
           envFrom:
             - configMapRef:
                 name: inference-config
+            - secretRef:
+                name: inference-db
           resources:
             requests:
               cpu: 250m

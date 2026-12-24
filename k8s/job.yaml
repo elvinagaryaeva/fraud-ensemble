@@ -8,7 +8,7 @@ spec:
       restartPolicy: Never
       containers:
         - name: download
-          image: ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0
+          image: ghcr.io/elvinagaryaeva/fraud-ensemble:3.0.0
           command:
             - sh
             - -c

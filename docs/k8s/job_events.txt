@@ -1,0 +1,3 @@
+LAST SEEN   TYPE     REASON             OBJECT               MESSAGE
+40m         Normal   SuccessfulCreate   job/model-download   Created pod: model-download-xrzcj
+40m         Normal   Completed          job/model-download   Job completed

@@ -1,8 +1,8 @@
 transport: http
 port: 8080
 request_path: examples/infer_request.json
-image: <registry>/fraud-ensemble:v1.0.0
+image: ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0
 model_name: fraud-ensemble
 hpa: true
-db_features: true
-model_versioning: true
+db_features: false
+model_versioning: false

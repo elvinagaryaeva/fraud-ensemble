@@ -1,2 +1,2 @@
-NAME             STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
-inference-data   Bound    pvc-a95268b6-b078-4a93-810e-3ce843223e89   1Gi        RWO            local-path     <unset>                 17m
+NAME             STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+inference-data   Bound    pvc-37f1a436-c437-4ece-9f09-0571fe8f4404   1Gi        RWO            local-path     <unset>                 40m   Filesystem

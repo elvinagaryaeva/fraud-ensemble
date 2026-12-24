@@ -1,0 +1,2 @@
+NAME        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                                         SELECTOR
+inference   2/2     2            2           40m   inference    ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0   app=inference

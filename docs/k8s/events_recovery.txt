@@ -1,0 +1,181 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                 MESSAGE
+43m         Normal    Scheduled                      pod/inference-784c64b5d4-vdpvh         Successfully assigned fraud-test/inference-784c64b5d4-vdpvh to k3d-fraud-server-0
+43m         Normal    Scheduled                      pod/inference-784c64b5d4-8xgxn         Successfully assigned fraud-test/inference-784c64b5d4-8xgxn to k3d-fraud-server-0
+6m36s       Normal    Scheduled                      pod/inference-7ff4cf7d84-wnnr4         Successfully assigned fraud-test/inference-7ff4cf7d84-wnnr4 to k3d-fraud-server-0
+37m         Normal    Scheduled                      pod/inference-8667ddf968-kzfnj         Successfully assigned fraud-test/inference-8667ddf968-kzfnj to k3d-fraud-server-0
+7m28s       Normal    Scheduled                      pod/debug                              Successfully assigned fraud-test/debug to k3d-fraud-server-0
+7m1s        Normal    Scheduled                      pod/inference-7ff4cf7d84-lfgn7         Successfully assigned fraud-test/inference-7ff4cf7d84-lfgn7 to k3d-fraud-server-0
+4m43s       Normal    Scheduled                      pod/inference-588659668-lswsj          Successfully assigned fraud-test/inference-588659668-lswsj to k3d-fraud-server-0
+43m         Warning   FailedScheduling               pod/inference-784c64b5d4-8xgxn         0/1 nodes are available: persistentvolumeclaim "inference-data" not found. not found
+5m7s        Normal    Scheduled                      pod/inference-588659668-7xwj2          Successfully assigned fraud-test/inference-588659668-7xwj2 to k3d-fraud-server-0
+41m         Normal    Scheduled                      pod/inference-67c65575db-sxmmv         Successfully assigned fraud-test/inference-67c65575db-sxmmv to k3d-fraud-server-0
+41m         Normal    Scheduled                      pod/inference-67c65575db-g2792         Successfully assigned fraud-test/inference-67c65575db-g2792 to k3d-fraud-server-0
+43m         Normal    Scheduled                      pod/model-download-xrzcj               Successfully assigned fraud-test/model-download-xrzcj to k3d-fraud-server-0
+43m         Warning   FailedScheduling               pod/model-download-xrzcj               running PreBind plugin "VolumeBinding": Operation cannot be fulfilled on persistentvolumeclaims "inference-data": the object has been modified; please apply your changes to the latest version and try again
+41m         Normal    Scheduled                      pod/inference-7944488f9d-rpttm         Successfully assigned fraud-test/inference-7944488f9d-rpttm to k3d-fraud-server-0
+36m         Normal    Scheduled                      pod/inference-8667ddf968-9wr5s         Successfully assigned fraud-test/inference-8667ddf968-9wr5s to k3d-fraud-server-0
+20m         Normal    Scheduled                      pod/inference-8667ddf968-2rktm         Successfully assigned fraud-test/inference-8667ddf968-2rktm to k3d-fraud-server-0
+35m         Normal    Scheduled                      pod/debug                              Successfully assigned fraud-test/debug to k3d-fraud-server-0
+4m11s       Normal    Scheduled                      pod/inference-588659668-87752          Successfully assigned fraud-test/inference-588659668-87752 to k3d-fraud-server-0
+43m         Warning   FailedScheduling               pod/inference-784c64b5d4-8xgxn         running PreBind plugin "VolumeBinding": Operation cannot be fulfilled on persistentvolumeclaims "inference-data": the object has been modified; please apply your changes to the latest version and try again
+43m         Warning   FailedScheduling               pod/inference-784c64b5d4-vdpvh         0/1 nodes are available: persistentvolumeclaim "inference-data" not found. not found
+27m         Normal    Scheduled                      pod/inference-8667ddf968-t745f         Successfully assigned fraud-test/inference-8667ddf968-t745f to k3d-fraud-server-0
+43m         Normal    WaitForPodScheduled            persistentvolumeclaim/inference-data   waiting for pods inference-784c64b5d4-8xgxn,inference-784c64b5d4-vdpvh,model-download-xrzcj to be scheduled
+43m         Normal    SuccessfulCreate               replicaset/inference-784c64b5d4        Created pod: inference-784c64b5d4-8xgxn
+43m         Normal    SuccessfulCreate               replicaset/inference-784c64b5d4        Created pod: inference-784c64b5d4-vdpvh
+43m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-784c64b5d4 from 0 to 2
+43m         Normal    SuccessfulCreate               job/model-download                     Created pod: model-download-xrzcj
+43m         Normal    ExternalProvisioning           persistentvolumeclaim/inference-data   Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+43m         Normal    Provisioning                   persistentvolumeclaim/inference-data   External provisioner is provisioning volume for claim "fraud-test/inference-data"
+43m         Normal    ProvisioningSucceeded          persistentvolumeclaim/inference-data   Successfully provisioned volume pvc-37f1a436-c437-4ece-9f09-0571fe8f4404
+43m         Normal    Created                        pod/model-download-xrzcj               Container created
+43m         Normal    Created                        pod/inference-784c64b5d4-8xgxn         Container created
+43m         Normal    Pulled                         pod/inference-784c64b5d4-8xgxn         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+43m         Normal    Started                        pod/inference-784c64b5d4-8xgxn         Container started
+43m         Normal    Pulled                         pod/inference-784c64b5d4-vdpvh         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+43m         Normal    Created                        pod/inference-784c64b5d4-vdpvh         Container created
+43m         Normal    Started                        pod/inference-784c64b5d4-vdpvh         Container started
+43m         Normal    Pulled                         pod/model-download-xrzcj               Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+43m         Normal    Started                        pod/model-download-xrzcj               Container started
+42m         Normal    Created                        pod/inference-784c64b5d4-vdpvh         Container created
+42m         Normal    Started                        pod/inference-784c64b5d4-vdpvh         Container started
+42m         Normal    Pulled                         pod/inference-784c64b5d4-vdpvh         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+42m         Normal    Started                        pod/inference-784c64b5d4-8xgxn         Container started
+42m         Normal    Created                        pod/inference-784c64b5d4-8xgxn         Container created
+42m         Normal    Pulled                         pod/inference-784c64b5d4-8xgxn         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+42m         Normal    Completed                      job/model-download                     Job completed
+42m         Warning   Unhealthy                      pod/inference-784c64b5d4-vdpvh         Readiness probe failed: Get "http://10.42.0.12:8080/v2/health/ready": dial tcp 10.42.0.12:8080: connect: connection refused
+42m         Warning   Unhealthy                      pod/inference-784c64b5d4-8xgxn         Readiness probe failed: Get "http://10.42.0.10:8080/v2/health/ready": dial tcp 10.42.0.10:8080: connect: connection refused
+42m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/inference      failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+42m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/inference      invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+41m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-7944488f9d from 0 to 1
+41m         Normal    SuccessfulDelete               replicaset/inference-7944488f9d        Deleted pod: inference-7944488f9d-rpttm
+41m         Normal    SuccessfulCreate               replicaset/inference-67c65575db        Created pod: inference-67c65575db-g2792
+41m         Normal    Created                        pod/inference-67c65575db-g2792         Container created
+41m         Normal    SuccessfulCreate               replicaset/inference-7944488f9d        Created pod: inference-7944488f9d-rpttm
+41m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-7944488f9d from 1 to 0
+41m         Normal    Pulled                         pod/inference-67c65575db-g2792         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+41m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-67c65575db from 0 to 1
+41m         Normal    Pulled                         pod/inference-67c65575db-g2792         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+41m         Normal    Started                        pod/inference-67c65575db-g2792         Container started
+41m         Normal    Created                        pod/inference-67c65575db-g2792         Container created
+41m         Normal    Started                        pod/inference-67c65575db-g2792         Container started
+41m         Warning   Unhealthy                      pod/inference-67c65575db-g2792         Readiness probe failed: Get "http://10.42.0.13:8080/v2/health/ready": dial tcp 10.42.0.13:8080: connect: connection refused
+41m         Normal    SuccessfulCreate               replicaset/inference-67c65575db        Created pod: inference-67c65575db-sxmmv
+41m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-67c65575db from 1 to 2
+41m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-784c64b5d4 from 2 to 1
+41m         Normal    Killing                        pod/inference-784c64b5d4-vdpvh         Stopping container inference
+41m         Normal    SuccessfulDelete               replicaset/inference-784c64b5d4        Deleted pod: inference-784c64b5d4-vdpvh
+41m         Normal    Pulled                         pod/inference-67c65575db-sxmmv         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+41m         Normal    Pulled                         pod/inference-67c65575db-sxmmv         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+41m         Normal    Created                        pod/inference-67c65575db-sxmmv         Container created
+41m         Normal    Started                        pod/inference-67c65575db-sxmmv         Container started
+41m         Normal    Started                        pod/inference-67c65575db-sxmmv         Container started
+41m         Normal    Created                        pod/inference-67c65575db-sxmmv         Container created
+40m         Warning   Unhealthy                      pod/inference-67c65575db-sxmmv         Readiness probe failed: Get "http://10.42.0.14:8080/v2/health/ready": dial tcp 10.42.0.14:8080: connect: connection refused
+40m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-784c64b5d4 from 1 to 0
+40m         Normal    Killing                        pod/inference-784c64b5d4-8xgxn         Stopping container inference
+40m         Normal    SuccessfulDelete               replicaset/inference-784c64b5d4        Deleted pod: inference-784c64b5d4-8xgxn
+37m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-8667ddf968 from 0 to 1
+37m         Normal    SuccessfulCreate               replicaset/inference-8667ddf968        Created pod: inference-8667ddf968-kzfnj
+37m         Normal    Started                        pod/inference-8667ddf968-kzfnj         Container started
+37m         Normal    Created                        pod/inference-8667ddf968-kzfnj         Container created
+37m         Normal    Pulled                         pod/inference-8667ddf968-kzfnj         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+37m         Normal    Created                        pod/inference-8667ddf968-kzfnj         Container created
+37m         Normal    Started                        pod/inference-8667ddf968-kzfnj         Container started
+37m         Normal    Pulled                         pod/inference-8667ddf968-kzfnj         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+36m         Normal    SuccessfulDelete               replicaset/inference-67c65575db        Deleted pod: inference-67c65575db-g2792
+36m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-67c65575db from 2 to 1
+36m         Normal    SuccessfulCreate               replicaset/inference-8667ddf968        Created pod: inference-8667ddf968-9wr5s
+36m         Normal    Killing                        pod/inference-67c65575db-g2792         Stopping container inference
+36m         Normal    Pulled                         pod/inference-8667ddf968-9wr5s         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+36m         Normal    Pulled                         pod/inference-8667ddf968-9wr5s         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+36m         Normal    Created                        pod/inference-8667ddf968-9wr5s         Container created
+36m         Normal    Started                        pod/inference-8667ddf968-9wr5s         Container started
+36m         Normal    Created                        pod/inference-8667ddf968-9wr5s         Container created
+36m         Normal    Started                        pod/inference-8667ddf968-9wr5s         Container started
+36m         Warning   Unhealthy                      pod/inference-8667ddf968-9wr5s         Readiness probe failed: Get "http://10.42.0.16:8080/v2/health/ready": dial tcp 10.42.0.16:8080: connect: connection refused
+36m         Normal    Killing                        pod/inference-67c65575db-sxmmv         Stopping container inference
+36m         Normal    SuccessfulDelete               replicaset/inference-67c65575db        Deleted pod: inference-67c65575db-sxmmv
+35m         Normal    Created                        pod/debug                              Container created
+35m         Normal    Started                        pod/debug                              Container started
+35m         Normal    Pulled                         pod/debug                              Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+27m         Normal    Pulled                         pod/inference-8667ddf968-t745f         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+27m         Normal    SuccessfulCreate               replicaset/inference-8667ddf968        Created pod: inference-8667ddf968-t745f
+27m         Normal    Started                        pod/inference-8667ddf968-t745f         Container started
+27m         Normal    Created                        pod/inference-8667ddf968-t745f         Container created
+27m         Normal    Pulled                         pod/inference-8667ddf968-t745f         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+27m         Normal    Created                        pod/inference-8667ddf968-t745f         Container created
+27m         Normal    Started                        pod/inference-8667ddf968-t745f         Container started
+26m         Warning   Unhealthy                      pod/inference-8667ddf968-t745f         Readiness probe failed: Get "http://10.42.0.18:8080/v2/health/ready": dial tcp 10.42.0.18:8080: connect: connection refused
+21m         Normal    Killing                        pod/inference-8667ddf968-t745f         Stopping container inference
+21m         Normal    SuccessfulDelete               replicaset/inference-8667ddf968        Deleted pod: inference-8667ddf968-t745f
+20m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-8667ddf968 from 2 to 3
+20m         Normal    SuccessfulRescale              horizontalpodautoscaler/inference      New size: 3; reason: cpu resource utilization (percentage of request) above target
+20m         Normal    SuccessfulCreate               replicaset/inference-8667ddf968        Created pod: inference-8667ddf968-2rktm
+20m         Normal    Created                        pod/inference-8667ddf968-2rktm         Container created
+20m         Normal    Started                        pod/inference-8667ddf968-2rktm         Container started
+20m         Normal    Pulled                         pod/inference-8667ddf968-2rktm         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+20m         Normal    Pulled                         pod/inference-8667ddf968-2rktm         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+20m         Normal    Created                        pod/inference-8667ddf968-2rktm         Container created
+20m         Normal    Started                        pod/inference-8667ddf968-2rktm         Container started
+19m         Warning   Unhealthy                      pod/inference-8667ddf968-kzfnj         Readiness probe failed: Get "http://10.42.0.15:8080/v2/health/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+14m         Normal    SuccessfulDelete               replicaset/inference-8667ddf968        Deleted pod: inference-8667ddf968-2rktm
+14m         Normal    Killing                        pod/inference-8667ddf968-2rktm         Stopping container inference
+14m         Normal    SuccessfulRescale              horizontalpodautoscaler/inference      New size: 2; reason: All metrics below target
+14m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-8667ddf968 from 3 to 2
+7m26s       Normal    Pulled                         pod/debug                              Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+7m26s       Normal    Created                        pod/debug                              Container created
+7m26s       Normal    Started                        pod/debug                              Container started
+7m1s        Normal    SuccessfulCreate               replicaset/inference-7ff4cf7d84        Created pod: inference-7ff4cf7d84-lfgn7
+7m          Normal    Pulled                         pod/inference-7ff4cf7d84-lfgn7         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+7m          Normal    Created                        pod/inference-7ff4cf7d84-lfgn7         Container created
+7m          Normal    Started                        pod/inference-7ff4cf7d84-lfgn7         Container started
+6m59s       Normal    Started                        pod/inference-7ff4cf7d84-lfgn7         Container started
+6m59s       Normal    Pulled                         pod/inference-7ff4cf7d84-lfgn7         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+6m59s       Normal    Created                        pod/inference-7ff4cf7d84-lfgn7         Container created
+6m46s       Warning   Unhealthy                      pod/inference-7ff4cf7d84-lfgn7         Readiness probe failed: Get "http://10.42.0.21:8080/v2/health/ready": dial tcp 10.42.0.21:8080: connect: connection refused
+6m36s       Normal    Killing                        pod/inference-8667ddf968-9wr5s         Stopping container inference
+6m36s       Normal    SuccessfulCreate               replicaset/inference-7ff4cf7d84        Created pod: inference-7ff4cf7d84-wnnr4
+6m36s       Normal    SuccessfulDelete               replicaset/inference-8667ddf968        Deleted pod: inference-8667ddf968-9wr5s
+6m35s       Normal    Started                        pod/inference-7ff4cf7d84-wnnr4         Container started
+6m35s       Normal    Pulled                         pod/inference-7ff4cf7d84-wnnr4         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+6m35s       Normal    Created                        pod/inference-7ff4cf7d84-wnnr4         Container created
+6m34s       Normal    Started                        pod/inference-7ff4cf7d84-wnnr4         Container started
+6m34s       Normal    Created                        pod/inference-7ff4cf7d84-wnnr4         Container created
+6m34s       Normal    Pulled                         pod/inference-7ff4cf7d84-wnnr4         Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+6m22s       Normal    SuccessfulDelete               replicaset/inference-8667ddf968        Deleted pod: inference-8667ddf968-kzfnj
+6m22s       Normal    Killing                        pod/inference-8667ddf968-kzfnj         Stopping container inference
+6m21s       Warning   Unhealthy                      pod/inference-8667ddf968-kzfnj         Readiness probe failed: Get "http://10.42.0.15:8080/v2/health/ready": dial tcp 10.42.0.15:8080: connect: connection refused
+5m7s        Normal    SuccessfulCreate               replicaset/inference-588659668         Created pod: inference-588659668-7xwj2
+5m6s        Normal    Started                        pod/inference-588659668-7xwj2          Container started
+5m6s        Normal    Pulled                         pod/inference-588659668-7xwj2          Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+5m6s        Normal    Created                        pod/inference-588659668-7xwj2          Container created
+5m5s        Normal    Started                        pod/inference-588659668-7xwj2          Container started
+5m5s        Normal    Created                        pod/inference-588659668-7xwj2          Container created
+5m5s        Normal    Pulled                         pod/inference-588659668-7xwj2          Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m53s       Warning   Unhealthy                      pod/inference-588659668-7xwj2          Readiness probe failed: Get "http://10.42.0.23:8080/v2/health/ready": dial tcp 10.42.0.23:8080: connect: connection refused
+4m43s       Normal    SuccessfulDelete               replicaset/inference-7ff4cf7d84        Deleted pod: inference-7ff4cf7d84-wnnr4
+4m43s       Normal    SuccessfulCreate               replicaset/inference-588659668         Created pod: inference-588659668-lswsj
+4m43s       Normal    Killing                        pod/inference-7ff4cf7d84-wnnr4         Stopping container inference
+4m42s       Normal    Pulled                         pod/inference-588659668-lswsj          Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m42s       Normal    Created                        pod/inference-588659668-lswsj          Container created
+4m42s       Normal    Started                        pod/inference-588659668-lswsj          Container started
+4m41s       Normal    Started                        pod/inference-588659668-lswsj          Container started
+4m41s       Normal    Created                        pod/inference-588659668-lswsj          Container created
+4m41s       Normal    Pulled                         pod/inference-588659668-lswsj          Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m29s       Warning   Unhealthy                      pod/inference-588659668-lswsj          Readiness probe failed: Get "http://10.42.0.24:8080/v2/health/ready": dial tcp 10.42.0.24:8080: connect: connection refused
+4m19s       Normal    ScalingReplicaSet              deployment/inference                   (combined from similar events): Scaled down replica set inference-7ff4cf7d84 from 1 to 0
+4m19s       Normal    SuccessfulDelete               replicaset/inference-7ff4cf7d84        Deleted pod: inference-7ff4cf7d84-lfgn7
+4m19s       Normal    Killing                        pod/inference-7ff4cf7d84-lfgn7         Stopping container inference
+4m12s       Normal    Killing                        pod/inference-588659668-7xwj2          Stopping container inference
+4m11s       Normal    SuccessfulCreate               replicaset/inference-588659668         Created pod: inference-588659668-87752
+4m10s       Normal    Created                        pod/inference-588659668-87752          Container created
+4m10s       Normal    Pulled                         pod/inference-588659668-87752          Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m10s       Normal    Pulled                         pod/inference-588659668-87752          Container image "ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0" already present on machine and can be accessed by the pod
+4m10s       Normal    Started                        pod/inference-588659668-87752          Container started
+4m9s        Normal    Created                        pod/inference-588659668-87752          Container created
+4m9s        Normal    Started                        pod/inference-588659668-87752          Container started
+4m          Warning   FailedGetResourceMetric        horizontalpodautoscaler/inference      failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+4m          Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/inference      invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+3m58s       Warning   Unhealthy                      pod/inference-588659668-87752          Readiness probe failed: Get "http://10.42.0.25:8080/v2/health/ready": dial tcp 10.42.0.25:8080: connect: connection refused

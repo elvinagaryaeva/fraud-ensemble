@@ -7,8 +7,8 @@ metadata:
   annotations:
     kubectl.kubernetes.io/last-applied-configuration: |
       {"apiVersion":"v1","data":{"MODEL_NAME":"fraud-ensemble","MODEL_PATH":"/data/models"},"kind":"ConfigMap","metadata":{"annotations":{},"name":"inference-config","namespace":"fraud-test"}}
-  creationTimestamp: "2026-12-23T16:28:07Z"
+  creationTimestamp: "2026-12-24T18:14:56Z"
   name: inference-config
   namespace: fraud-test
-  resourceVersion: "990"
-  uid: ae544dbf-282f-43a7-bf48-fc7a6e532f37
+  resourceVersion: "2078"
+  uid: 2b14d9ef-d4f9-4709-9599-b6a3f57f6af7

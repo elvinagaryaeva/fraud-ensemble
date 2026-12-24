@@ -1,2 +1,2 @@
-NAME             STATUS     COMPLETIONS   DURATION   AGE
-model-download   Complete   1/1           19s        14m
+NAME             STATUS     COMPLETIONS   DURATION   AGE   CONTAINERS   IMAGES                                         SELECTOR
+model-download   Complete   1/1           26s        40m   download     ghcr.io/elvinagaryaeva/fraud-ensemble:v1.0.0   batch.kubernetes.io/controller-uid=42357f57-4335-4c2e-9422-7651316a941c

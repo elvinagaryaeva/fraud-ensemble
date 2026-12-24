@@ -1,3 +1,14 @@
-LAST SEEN   TYPE     REASON              OBJECT                              MESSAGE
-8m19s       Normal   SuccessfulRescale   horizontalpodautoscaler/inference   New size: 3; reason: cpu resource utilization (percentage of request) above target
-2s          Normal   SuccessfulRescale   horizontalpodautoscaler/inference   New size: 2; reason: All metrics below target
+31m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-784c64b5d4 from 0 to 2
+30m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-7944488f9d from 0 to 1
+30m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-7944488f9d from 1 to 0
+30m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-67c65575db from 0 to 1
+29m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-784c64b5d4 from 2 to 1
+29m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-67c65575db from 1 to 2
+29m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-784c64b5d4 from 1 to 0
+25m         Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-8667ddf968 from 0 to 1
+25m         Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-67c65575db from 2 to 1
+9m33s       Normal    ScalingReplicaSet              deployment/inference                   (combined from similar events): Scaled down replica set inference-8667ddf968 from 3 to 2
+9m18s       Normal    SuccessfulRescale              horizontalpodautoscaler/inference      New size: 3; reason: cpu resource utilization (percentage of request) above target
+9m18s       Normal    ScalingReplicaSet              deployment/inference                   Scaled up replica set inference-8667ddf968 from 2 to 3
+3m17s       Normal    ScalingReplicaSet              deployment/inference                   Scaled down replica set inference-8667ddf968 from 3 to 2
+3m17s       Normal    SuccessfulRescale              horizontalpodautoscaler/inference      New size: 2; reason: All metrics below target

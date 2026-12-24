@@ -1,2 +1,2 @@
 NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
-inference   Deployment/inference   cpu: 2%/70%   2         3         3          16m
+inference   Deployment/inference   cpu: 1%/70%   2         3         2          31m

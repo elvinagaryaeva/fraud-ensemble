@@ -32,7 +32,6 @@ def load_features_from_db(tx_id: str):
         host=os.getenv("host"),
         port=int(os.getenv("port", "5432")),
         database=os.getenv("dbname"),
-)
     )
     try:
         rows = conn.run(

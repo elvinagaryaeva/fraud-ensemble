@@ -130,10 +130,14 @@ def infer(model_name: str, req: InferenceRequest):
 
     if len(req.inputs) != 1:
         raise HTTPException(status_code=400, detail="exactly one input tensor required")
-    
+
     t = req.inputs[0]
+
     if t.name != "input":
-        raise HTTPException(status_code=400, detail=f"unknown input name '{t.name}', expected 'input'")
+        raise HTTPException(
+            status_code=400,
+            detail=f"unknown input name '{t.name}', expected 'input'",
+        )
 
     if len(t.shape) != 2:
         raise HTTPException(
@@ -156,15 +160,19 @@ def infer(model_name: str, req: InferenceRequest):
             detail=f"batch size {batch} exceeds maximum {MAX_BATCH}",
         )
 
-
-    try:
-        x = np.asarray(t.data, dtype=np.float32).reshape(batch, N_RAW_FEATURES)
-    except Exception as e:
-        raise HTTPException(status_code=400, detail=f"invalid input data: {e}")
+    if req.id:
+        feats = load_features_from_db(req.id)
+        if feats is None:
+            raise HTTPException(status_code=404, detail=f"transaction '{req.id}' not found")
+        x = np.asarray(feats, dtype=np.float32).reshape(1, N_RAW_FEATURES)
+    else:
+        try:
+            x = np.asarray(t.data, dtype=np.float32).reshape(batch, N_RAW_FEATURES)
+        except Exception as e:
+            raise HTTPException(status_code=400, detail=f"invalid input data: {e}")
 
     if not np.all(np.isfinite(x)):
         raise HTTPException(status_code=422, detail="input contains NaN or Inf")
-
 
     try:
         result = state.model.predict(x)
@@ -175,15 +183,6 @@ def infer(model_name: str, req: InferenceRequest):
     probs = np.asarray(result["probabilities"], dtype=np.float32)
     if probs.ndim == 1:
         probs = probs.reshape(-1, 1)
-
-
-    if req.id:
-        feats = load_features_from_db(req.id)
-        if feats is not None:
-            x = np.asarray(feats, dtype=np.float32).reshape(1, -1)
-        else:
-            raise HTTPException(404, f"transaction '{req.id}' not found")
-
 
     out_tensors = [
         OutputTensor(
@@ -206,7 +205,6 @@ def infer(model_name: str, req: InferenceRequest):
         id=req.id,
         outputs=out_tensors,
     )
-
 
 @app.exception_handler(RequestValidationError)
 async def validation_exception_handler(request, exc):

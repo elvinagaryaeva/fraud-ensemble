@@ -5,7 +5,7 @@ request_file: examples/infer_request.json
 inference_path: /v2/models/{model_name}/infer
 metadata_path: /v2/models/{model_name}
 
-image: ghcr.io/elvinagaryaeva/fraud-ensemble:3.0.0
+image: ghcr.io/elvinagaryaeva/fraud-ensemble:3.0.1
 
 hpa: true
 model_versioning: true
